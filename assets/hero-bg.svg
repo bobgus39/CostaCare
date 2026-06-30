@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMax slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B2545"/>
+      <stop offset="55%" stop-color="#13345f"/>
+      <stop offset="100%" stop-color="#1c4a7a"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#E9C766"/>
+      <stop offset="100%" stop-color="#C9A227" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#sky)"/>
+  <circle cx="1260" cy="230" r="260" fill="url(#sun)"/>
+  <circle cx="1260" cy="230" r="90" fill="#EFD27E" opacity="0.9"/>
+
+  <!-- distant hills -->
+  <path d="M0 560 C 200 500, 400 540, 620 500 C 860 455, 1100 520, 1600 470 L1600 1000 L0 1000 Z" fill="#16406b" opacity="0.55"/>
+
+  <!-- sea -->
+  <path d="M0 660 C 300 630, 500 680, 800 650 C 1100 620, 1300 660, 1600 630 L1600 1000 L0 1000 Z" fill="#1c4a7a"/>
+  <path d="M0 700 C 300 675, 550 715, 850 690 C 1150 665, 1350 705, 1600 680 L1600 1000 L0 1000 Z" fill="#22588e" opacity="0.8"/>
+
+  <!-- villa silhouette cluster -->
+  <g fill="#0B2545">
+    <rect x="180" y="560" width="320" height="160" />
+    <polygon points="160,560 340,460 520,560" />
+    <rect x="240" y="612" width="46" height="68" fill="#C9A227" opacity="0.8"/>
+
+    <rect x="540" y="600" width="220" height="120" />
+    <polygon points="525,600 650,520 775,600" />
+    <rect x="592" y="638" width="38" height="82" fill="#C9A227" opacity="0.8"/>
+
+    <rect x="60" y="630" width="140" height="90" />
+    <polygon points="50,630 130,575 210,630" />
+  </g>
+
+  <!-- palm tree -->
+  <g fill="#0B2545">
+    <rect x="930" y="560" width="14" height="160" rx="6"/>
+    <path d="M937 560 C 900 520, 850 510, 820 530 C 860 540, 895 555, 937 575 Z"/>
+    <path d="M937 560 C 980 515, 1030 510, 1060 535 C 1015 540, 980 555, 937 575 Z"/>
+    <path d="M937 555 C 920 505, 925 470, 945 445 C 950 485, 945 525, 937 565 Z"/>
+    <path d="M937 555 C 960 510, 995 490, 1030 495 C 995 520, 965 540, 937 565 Z"/>
+  </g>
+
+  <!-- foreground sea band (darkest, sits under the CSS wave divider) -->
+  <path d="M0 740 C 300 715, 550 760, 850 735 C 1150 710, 1350 750, 1600 725 L1600 1000 L0 1000 Z" fill="#0B2545"/>
+</svg>

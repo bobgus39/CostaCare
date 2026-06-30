@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Costa Care — Property care, Costa Blanca</title>
+<meta name="description" content="Costa Care: integral property care for non-resident homeowners on the Costa Blanca. Pool maintenance, cleaning, key-holding and property checks." />
+<link rel="icon" href="logo.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar" id="navbar">
+  <div class="container navbar__inner">
+    <a href="#top" class="brand" aria-label="Costa Care home">
+      <img src="logo.svg" alt="Costa Care" class="brand__logo" />
+      <span class="brand__word"><span class="brand__costa">COSTA</span><span class="brand__care">CARE</span></span>
+    </a>
+
+    <nav class="nav" id="primaryNav" aria-label="Primary">
+      <a href="#services" data-i18n="nav.services">Services</a>
+      <a href="#how-it-works" data-i18n="nav.how">How it works</a>
+      <a href="#simulator" data-i18n="nav.simulator">Price simulator</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+
+    <div class="navbar__actions">
+      <div class="lang-toggle" role="group" aria-label="Language selector">
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+        <span class="lang-sep">|</span>
+        <button type="button" class="lang-btn" data-lang="es" aria-pressed="false">ES</button>
+      </div>
+      <a href="https://wa.me/34642995170" target="_blank" rel="noopener" class="btn btn--gold btn--sm" data-i18n="nav.cta">WhatsApp</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="primaryNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero__bg" style="background-image:url('assets/hero-bg.svg')" aria-hidden="true"></div>
+    <div class="hero__overlay" aria-hidden="true"></div>
+    <svg class="hero__wave" viewBox="0 0 1600 100" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 60 C 250 20, 450 95, 750 55 C 1050 15, 1250 90, 1600 50 L1600 100 L0 100 Z" fill="#FAF8F3"/>
+    </svg>
+    <div class="container hero__inner">
+      <h1 class="hero__headline" data-i18n="hero.headline">Your home on the Costa Blanca, cared for as if you lived here.</h1>
+      <p class="hero__subtext" data-i18n="hero.subtext">One trusted, all-in-one property care service for owners who live abroad — pool, cleaning, key-holding and property checks, handled with care while you're away.</p>
+      <div class="hero__ctas">
+        <a href="#simulator" class="btn btn--gold btn--lg" data-i18n="hero.ctaPrimary">See your estimated price</a>
+        <a href="#how-it-works" class="btn btn--ghost btn--lg" data-i18n="hero.ctaSecondary">How it works</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section services" id="services">
+    <div class="container">
+      <p class="eyebrow" data-i18n="services.eyebrow">What we do</p>
+      <h2 class="section__title" data-i18n="services.title">Everything your property needs, from one trusted person</h2>
+      <p class="section__lead" data-i18n="services.lead">No more juggling different contractors. Costa Care looks after your home with a single point of contact you can trust.</p>
+
+      <div class="cards">
+        <article class="card">
+          <div class="card__icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M24 6c-8 6-14 12-14 20a14 14 0 0 0 28 0c0-8-6-14-14-20Z" stroke="#0B2545" stroke-width="2.4" stroke-linejoin="round"/><path d="M16 30c2 3 5 4 8 4s6-1 8-4" stroke="#C9A227" stroke-width="2.4" stroke-linecap="round"/></svg>
+          </div>
+          <h3 data-i18n="services.pool.title">Pool maintenance</h3>
+          <p data-i18n="services.pool.desc">Regular cleaning, water treatment and equipment checks so your pool is always swim-ready, even when you're not there.</p>
+        </article>
+
+        <article class="card">
+          <div class="card__icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none"><rect x="10" y="8" width="28" height="32" rx="2" stroke="#0B2545" stroke-width="2.4"/><path d="M16 18h16M16 25h16M16 32h10" stroke="#C9A227" stroke-width="2.4" stroke-linecap="round"/></svg>
+          </div>
+          <h3 data-i18n="services.cleaning.title">Cleaning &amp; changeover</h3>
+          <p data-i18n="services.cleaning.desc">Thorough cleaning between guests or before your arrival, plus linen and changeover management for rentals.</p>
+        </article>
+
+        <article class="card">
+          <div class="card__icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none"><circle cx="18" cy="18" r="8" stroke="#0B2545" stroke-width="2.4"/><path d="M24 24 L38 38M31 31 L36 26M35 35 L40 30" stroke="#C9A227" stroke-width="2.4" stroke-linecap="round"/></svg>
+          </div>
+          <h3 data-i18n="services.keys.title">Key-holding &amp; property checks</h3>
+          <p data-i18n="services.keys.desc">Secure key-holding with regular visits to check your property, handle deliveries and respond if anything needs attention.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY COSTA CARE -->
+  <section class="section why" id="why">
+    <div class="container">
+      <p class="eyebrow eyebrow--light" data-i18n="why.eyebrow">Why Costa Care</p>
+      <h2 class="section__title section__title--light" data-i18n="why.title">Peace of mind from abroad</h2>
+
+      <div class="why__grid">
+        <div class="why__item">
+          <span class="why__num">01</span>
+          <h3 data-i18n="why.insured.title">Fully insured</h3>
+          <p data-i18n="why.insured.desc">Every visit and every job is covered, so your property — and our work — is fully protected.</p>
+        </div>
+        <div class="why__item">
+          <span class="why__num">02</span>
+          <h3 data-i18n="why.languages.title">English &amp; German spoken</h3>
+          <p data-i18n="why.languages.desc">Clear communication in your language, with no confusion or translation issues.</p>
+        </div>
+        <div class="why__item">
+          <span class="why__num">03</span>
+          <h3 data-i18n="why.local.title">Local and reliable</h3>
+          <p data-i18n="why.local.desc">Based on the Costa Blanca, we know the area and respond quickly when it matters.</p>
+        </div>
+        <div class="why__item">
+          <span class="why__num">04</span>
+          <h3 data-i18n="why.recurring.title">Recurring care</h3>
+          <p data-i18n="why.recurring.desc">Scheduled visits keep your home consistently ready, not just tidied up once in a while.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="section how" id="how-it-works">
+    <div class="container">
+      <p class="eyebrow" data-i18n="how.eyebrow">How it works</p>
+      <h2 class="section__title" data-i18n="how.title">Getting started is simple</h2>
+
+      <div class="steps">
+        <div class="step">
+          <div class="step__circle">1</div>
+          <h3 data-i18n="how.step1.title">Get in touch</h3>
+          <p data-i18n="how.step1.desc">Tell us about your property and what you need — by form, email or phone.</p>
+        </div>
+        <div class="step__line" aria-hidden="true"></div>
+        <div class="step">
+          <div class="step__circle">2</div>
+          <h3 data-i18n="how.step2.title">We assess your property</h3>
+          <p data-i18n="how.step2.desc">We visit (or review details remotely) and put together a care plan that fits.</p>
+        </div>
+        <div class="step__line" aria-hidden="true"></div>
+        <div class="step">
+          <div class="step__circle">3</div>
+          <h3 data-i18n="how.step3.title">We take care of everything</h3>
+          <p data-i18n="how.step3.desc">Regular visits, updates and support — your home is looked after, wherever you are.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICE SIMULATOR -->
+  <section class="section simulator" id="simulator">
+    <div class="container">
+      <p class="eyebrow" data-i18n="sim.eyebrow">Price simulator</p>
+      <h2 class="section__title" data-i18n="sim.title">See an estimated price in seconds</h2>
+      <p class="section__lead" data-i18n="sim.lead">Adjust your property and the services you need to get an instant estimate — then confirm the exact price by phone or WhatsApp.</p>
+
+      <div class="simulator__inner">
+        <div class="simulator__form">
+          <div class="sim__field">
+            <span class="sim__label" data-i18n="sim.propertyType">Property type</span>
+            <div class="sim__pills" role="radiogroup" aria-label="Property type">
+              <button type="button" class="sim__pill is-active" role="radio" aria-checked="true" data-group="propertyType" data-value="apartment" data-i18n="sim.apartment">Apartment</button>
+              <button type="button" class="sim__pill" role="radio" aria-checked="false" data-group="propertyType" data-value="smallVilla" data-i18n="sim.smallVilla">Small villa</button>
+              <button type="button" class="sim__pill" role="radio" aria-checked="false" data-group="propertyType" data-value="largeVilla" data-i18n="sim.largeVilla">Large villa</button>
+            </div>
+          </div>
+
+          <div class="sim__field">
+            <label class="sim__checkbox">
+              <input type="checkbox" id="simPool" />
+              <span data-i18n="sim.hasPool">My property has a pool</span>
+            </label>
+            <div class="sim__sub" id="simPoolFreqWrap" hidden>
+              <label for="simPoolFreq" data-i18n="sim.poolFrequency">Pool maintenance frequency</label>
+              <select id="simPoolFreq">
+                <option value="biweekly" data-i18n="sim.biweekly">Every 2 weeks</option>
+                <option value="weekly" data-i18n="sim.weekly">Weekly</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="sim__field">
+            <label for="simCleaning" data-i18n="sim.cleaningFrequency">Cleaning frequency</label>
+            <select id="simCleaning">
+              <option value="none" data-i18n="sim.none">Not needed</option>
+              <option value="monthly" data-i18n="sim.monthly">Monthly</option>
+              <option value="biweekly" data-i18n="sim.biweekly">Every 2 weeks</option>
+              <option value="weekly" data-i18n="sim.weekly">Weekly</option>
+            </select>
+          </div>
+
+          <div class="sim__field">
+            <label for="simChecks" data-i18n="sim.checksFrequency">Property checks frequency</label>
+            <select id="simChecks">
+              <option value="monthly" data-i18n="sim.monthly">Monthly</option>
+              <option value="biweekly" data-i18n="sim.biweekly">Every 2 weeks</option>
+              <option value="weekly" data-i18n="sim.weekly">Weekly</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="simulator__result">
+          <p class="sim__resultLabel" data-i18n="sim.resultLabel">Estimated monthly cost</p>
+          <p class="sim__resultPrice"><span id="simPriceLow">35</span>&nbsp;&ndash;&nbsp;<span id="simPriceHigh">40</span>&nbsp;&euro;</p>
+          <p class="sim__note" data-i18n="sim.disclaimer">Indicative estimate only. Final pricing is confirmed by phone or WhatsApp after a quick property review.</p>
+          <div class="sim__ctas">
+            <a href="tel:+34642995170" class="btn btn--ghost btn--lg" data-i18n="sim.call">Call now</a>
+            <a id="simWhatsapp" href="https://wa.me/34642995170" target="_blank" rel="noopener" class="btn btn--gold btn--lg" data-i18n="sim.whatsapp">WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <p class="eyebrow" data-i18n="contact.eyebrow">Contact</p>
+      <h2 class="section__title" data-i18n="contact.title">Let's take care of your property</h2>
+      <p class="section__lead" data-i18n="contact.lead">We keep it simple — reach us directly by phone or WhatsApp, no forms and no waiting.</p>
+
+      <div class="contact__direct">
+        <a href="tel:+34642995170" class="contact__option">
+          <span class="contact__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .8-.2 1l-2.2 2.2Z" stroke="#0B2545" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          </span>
+          <span class="contact__optionText">
+            <span class="contact__optionLabel" data-i18n="contact.callLabel">Call us</span>
+            <span class="contact__optionValue">+34 642 995 170</span>
+          </span>
+        </a>
+        <a href="https://wa.me/34642995170" target="_blank" rel="noopener" class="contact__option contact__option--whatsapp">
+          <span class="contact__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3Z" stroke="#0B2545" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.5 8.6c.2-.5.5-.5.8-.5h.6c.2 0 .4 0 .6.4.2.5.7 1.6.7 1.8.1.1.1.3 0 .4-.1.2-.2.3-.3.4-.1.2-.3.3-.4.5-.1.1-.3.3-.1.6.2.4.9 1.4 1.9 2.3 1.3 1.1 2.3 1.5 2.7 1.6.2.1.4.1.5-.1.2-.2.6-.7.8-.9.2-.2.4-.2.6-.1l1.6.8c.2.1.4.2.4.4.1.2.1.9-.2 1.4-.4.6-1.4 1-1.9 1.1-.5 0-1.1.1-3.6-.9-3-1.2-4.9-4.2-5-4.4-.1-.2-.9-1.2-.9-2.3 0-1.1.6-1.7.8-1.9Z" fill="#0B2545"/></svg>
+          </span>
+          <span class="contact__optionText">
+            <span class="contact__optionLabel" data-i18n="contact.whatsappLabel">WhatsApp</span>
+            <span class="contact__optionValue">+34 642 995 170</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__brand">
+      <a href="#top" class="brand brand--footer" aria-label="Costa Care home">
+        <img src="logo.svg" alt="Costa Care" class="brand__logo" />
+        <span class="brand__word"><span class="brand__costa">COSTA</span><span class="brand__care">CARE</span></span>
+      </a>
+      <p data-i18n="footer.about">Integral property care for non-resident owners on the Costa Blanca.</p>
+    </div>
+
+    <div class="footer__col">
+      <h4 data-i18n="footer.contactTitle">Contact</h4>
+      <p><a href="tel:+34642995170">+34 642 995 170</a></p>
+      <p><a href="https://wa.me/34642995170" target="_blank" rel="noopener" data-i18n="contact.whatsappLabel">WhatsApp</a></p>
+    </div>
+
+    <div class="footer__col">
+      <h4 data-i18n="footer.areaTitle">Service area</h4>
+      <p data-i18n="footer.area">Ibi, Castalla, Onil, Tibi, Alcoy, Biar, Beneixama, Jijona, San Vicente</p>
+    </div>
+
+    <div class="footer__col">
+      <h4 data-i18n="footer.langTitle">Language</h4>
+      <div class="lang-toggle" role="group" aria-label="Language selector">
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+        <span class="lang-sep">|</span>
+        <button type="button" class="lang-btn" data-lang="es" aria-pressed="false">ES</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="container footer__bottom">
+    <p>&copy; <span id="year"></span> Costa Care. <span data-i18n="footer.rights">All rights reserved.</span></p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <style>
+      .navy { fill: #0B2545; }
+      .gold { fill: #C9A227; }
+    </style>
+  </defs>
+  <!-- Key bow shaped like a house roof -->
+  <path class="navy" d="M100 18
+    C 112 18, 122 26, 134 40
+    C 146 54, 150 66, 150 78
+    C 150 99.3, 132.9 116.5, 111.6 116.5
+    L 111.6 116.5
+    C 105 122, 95 122, 88.4 116.5
+    C 67.1 116.5, 50 99.3, 50 78
+    C 50 66, 54 54, 66 40
+    C 78 26, 88 18, 100 18 Z
+    M100 36
+    C 92 36, 85 41, 78 49
+    C 71 57, 68 65, 68 73
+    C 68 87.8, 80.2 99.5, 95 100
+    L 105 100
+    C 119.8 99.5, 132 87.8, 132 73
+    C 132 65, 129 57, 122 49
+    C 115 41, 108 36, 100 36 Z" />
+  <!-- house window inside the bow -->
+  <rect class="gold" x="93" y="58" width="7" height="7" />
+  <rect class="gold" x="103" y="58" width="7" height="7" />
+  <rect class="gold" x="93" y="68" width="7" height="7" />
+  <rect class="gold" x="103" y="68" width="7" height="7" />
+  <!-- key shaft -->
+  <rect class="navy" x="91" y="100" width="18" height="78" />
+  <!-- key teeth -->
+  <path class="gold" d="M83 132 L91 132 L91 144 L83 144 L83 138 L78 138 L78 132 L83 132 Z" />
+  <!-- key tip -->
+  <path class="navy" d="M91 178 L109 178 L100 192 Z" />
+  <!-- wave -->
+  <path class="navy" d="M30 152
+    C 55 175, 80 175, 100 158
+    C 120 141, 145 141, 170 164
+    C 150 168, 125 168, 105 152
+    C 85 136, 60 136, 30 152 Z" />
+  <path class="gold" d="M30 148
+    C 55 171, 80 171, 100 154
+    C 120 137, 145 137, 170 160
+    C 150 164, 125 164, 105 148
+    C 85 132, 60 132, 30 148 Z" />
+</svg>
